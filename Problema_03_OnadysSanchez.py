@@ -2,13 +2,14 @@
 # Grupo: 213022_945
 # Programa: Ingeniería en Inteligencia Artificial y Ciencia de Datos
 # Código Fuente: autoría propia
+# Matriz con los datos del inventario
+# Formato por fila: [Código del artículo, Nombre del artículo, Stock actual, Stock mínimo requerido]
+
 """
 Módulo de gestión y reabastecimiento de inventario (Problema 3 - Fase 5).
 Procesa una matriz bidimensional de productos para identificar artículos
 por debajo del stock mínimo y calcular la cantidad exacta a solicitar.
 """
-# Matriz con los datos del inventario
-# Formato por fila: [Código del artículo, Nombre del artículo, Stock actual, Stock mínimo requerido]
 inventario = [
     ["ART-01", "Teclado Mecánico", 8, 15],
     ["ART-02", "Mouse Inalámbrico", 20, 20],
@@ -23,14 +24,12 @@ def calcular_pedido(stock_actual, stock_minimo):
     Si el stock actual es menor que el mínimo, devuelve la diferencia.
     Si es mayor o igual, devuelve 0.
     """
-# Validamos si las existencias están por debajo del mínimo permitido
+# Validamos si las existencias están por debajo del mínimo permitido, y no hace falta pedir unidades
     if stock_actual < stock_minimo:
         cantidad_pedir = stock_minimo - stock_actual
         return cantidad_pedir
     else:
-# No hace falta pedir unidades
         return 0
-
 def mostrar_reporte(matriz_inventario):
     """
     Recorre toda la matriz de inventario fila por fila y muestra
@@ -41,7 +40,7 @@ def mostrar_reporte(matriz_inventario):
     print("========================================================")
     print(f"{'ARTÍCULO':<24} | {'CANTIDAD A PEDIR':>18}")
     print("-" * 56)
-    # Recorremos cada fila (item) dentro de la matriz
+# Recorremos cada fila (item) dentro de la matriz
     for item in matriz_inventario:
         codigo = item[0]         # Columna 0: Código del artículo
         nombre = item[1]         # Columna 1: Nombre del artículo
