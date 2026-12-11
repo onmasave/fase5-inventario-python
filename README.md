@@ -5,8 +5,7 @@ Este es el pseudocódigo base utilizado para resolver el problema de inventario 
 // Materia: Programación de Computadores (213022)
 // Actividad: Fase 5 - Evaluación Final POA (Problema 3: Inventario)
 // Estudiante: Onadys Sánchez
-// Descripción: Algoritmo que recorre una matriz de productos y calcula 
-//              cuántas unidades faltan para cumplir con el stock mínimo.
+// Descripción: Algoritmo que recorre una matriz de productos y calcula cuántas unidades faltan para cumplir con el stock mínimo.
 // =========================================================================
 
 Algoritmo GestionInventarioFase5
